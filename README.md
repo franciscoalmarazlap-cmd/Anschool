@@ -1,4 +1,5 @@
  Anschool · by A.N.A.H.I.
+archivos completos en :https://drive.google.com/drive/folders/1CTLeOVa8ry39KLwV_HTnyforRUh2rq6S
 
 ```bash
 # primero abrir terminal en cdm y estar en cd anschool
